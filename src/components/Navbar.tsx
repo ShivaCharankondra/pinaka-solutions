@@ -27,7 +27,6 @@ export function Navbar() {
   useEffect(() => setOpen(false), [location.pathname]);
 
   const isHome = location.pathname === "/";
-  const transparent = isHome && !scrolled;
 
   return (
     <header
@@ -39,15 +38,12 @@ export function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           className={[
-            "flex items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500",
-            scrolled ? "h-14" : "h-16",
-            transparent
-              ? "bg-white/5 backdrop-blur-md border border-white/10"
-              : "glass shadow-elegant",
+            "flex items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500 bg-white shadow-elegant",
+            scrolled ? "h-20" : "h-24",
           ].join(" ")}
         >
           <Link to="/" className="flex items-center gap-2 shrink-0" aria-label="Pinaka Solutions home">
-            <Logo className={scrolled ? "h-8 w-auto" : "h-10 w-auto"} />
+            <Logo className={scrolled ? "h-16 w-auto" : "h-20 w-auto"} />
           </Link>
 
           <ul className="hidden lg:flex items-center gap-1">
@@ -58,14 +54,13 @@ export function Navbar() {
                   <Link
                     to={item.to}
                     className={[
-                      "relative inline-flex h-9 items-center rounded-full px-4 text-sm font-medium transition-colors",
-                      transparent ? "text-white/90 hover:text-white" : "text-brand-navy hover:text-brand-blue",
-                      active && (transparent ? "text-white" : "text-brand-blue"),
+                      "relative inline-flex h-9 items-center rounded-full px-4 text-sm font-medium transition-colors text-brand-navy hover:text-brand-blue",
+                      active && "text-brand-blue",
                     ].filter(Boolean).join(" ")}
                   >
                     {item.label}
                     {active && (
-                      <span className={["absolute inset-x-4 bottom-1 h-0.5 rounded-full", transparent ? "bg-white" : "gradient-brand"].join(" ")} />
+                      <span className="absolute inset-x-4 bottom-1 h-0.5 rounded-full gradient-brand" />
                     )}
                   </Link>
                 </li>
@@ -85,8 +80,7 @@ export function Navbar() {
               aria-label="Toggle menu"
               onClick={() => setOpen((v) => !v)}
               className={[
-                "lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full",
-                transparent ? "text-white" : "text-brand-navy",
+                "lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-navy",
               ].join(" ")}
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}

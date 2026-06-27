@@ -44,24 +44,23 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="rounded-2xl bg-white p-3 inline-block">
-              <Logo className="h-12 w-auto" />
+              <Logo className="h-20 w-auto" />
             </div>
             <p className="mt-6 max-w-sm text-white/70 leading-relaxed">
               Pinaka Solutions partners with enterprises to deliver software,
               AI, cloud, data and global talent solutions that scale.
             </p>
-            <div className="mt-6 flex items-center gap-3">
-              {[Linkedin, Twitter, Instagram, Facebook].map((Icon, i) => (
+              <div className="mt-6 flex items-center gap-3">
                 <a
-                  key={i}
-                  href="#"
-                  aria-label="Social link"
+                  href="https://www.linkedin.com/in/pinaka-solutions-374262419"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 hover:bg-white/10 hover:border-brand-accent transition-colors"
                 >
-                  <Icon className="h-4 w-4" />
+                  <Linkedin className="h-4 w-4" />
                 </a>
-              ))}
-            </div>
+              </div>
           </div>
 
           <div className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-3 gap-8">
@@ -86,8 +85,14 @@ export function Footer() {
             <h4 className="text-sm font-semibold tracking-widest text-brand-accent uppercase">Contact</h4>
             <ul className="mt-4 space-y-3 text-sm text-white/75">
               <li className="flex items-start gap-2"><MapPin className="h-4 w-4 mt-0.5 text-brand-accent" /> Global HQ — Enterprise Tower</li>
-              <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-brand-accent" /> hello@pinakasolutions.com</li>
-              <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-brand-accent" /> +1 (555) 010-2030</li>
+              <li className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-brand-accent" /> 
+                <a href="mailto:Pinakasolutionhr@gmail.com" className="hover:text-white transition-colors">Pinakasolutionhr@gmail.com</a>
+              </li>
+              <li className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-brand-accent" /> 
+                <a href="tel:+919892592071" className="hover:text-white transition-colors">+91 98925 92071</a>
+              </li>
             </ul>
           </div>
         </div>

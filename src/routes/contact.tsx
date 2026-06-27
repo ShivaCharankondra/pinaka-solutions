@@ -42,12 +42,33 @@ function ContactPage() {
               {sent ? (
                 <div className="text-center py-10">
                   <CheckCircle2 className="mx-auto h-14 w-14 text-brand-green" />
-                  <h3 className="mt-4 text-2xl font-bold text-brand-navy">Thank you!</h3>
-                  <p className="mt-2 text-muted-foreground">Your message has been received. We'll be in touch shortly.</p>
+                  <h3 className="mt-4 text-2xl font-bold text-brand-navy">Redirecting...</h3>
+                  <p className="mt-2 text-muted-foreground">Opening WhatsApp to continue your conversation.</p>
                 </div>
               ) : (
                 <form
-                  onSubmit={(e) => { e.preventDefault(); setSent(true); }}
+                  onSubmit={(e) => { 
+                    e.preventDefault(); 
+                    const formData = new FormData(e.currentTarget);
+                    const name = formData.get("name");
+                    const email = formData.get("email");
+                    const phone = formData.get("phone");
+                    const company = formData.get("company");
+                    const service = formData.get("service");
+                    const message = formData.get("message");
+                    
+                    const text = `Hi, I am ${name}${company ? ` from ${company}` : ''}.
+Email: ${email}
+Phone: ${phone || "N/A"}
+Interested in: ${service}
+
+Message:
+${message}`;
+                    
+                    const whatsappUrl = `https://wa.me/919892592071?text=${encodeURIComponent(text)}`;
+                    window.open(whatsappUrl, "_blank");
+                    setSent(true);
+                  }}
                   className="grid gap-5 sm:grid-cols-2"
                 >
                   <Field label="Name" name="name" required />
@@ -82,8 +103,8 @@ function ContactPage() {
                 <h3 className="text-xl font-bold">Get in touch</h3>
                 <ul className="mt-6 space-y-5">
                   <Info icon={MapPin} label="Office" value="Global HQ — Enterprise Tower" />
-                  <Info icon={Mail} label="Email" value="hello@pinakasolutions.com" />
-                  <Info icon={Phone} label="Phone" value="+1 (555) 010-2030" />
+                  <Info icon={Mail} label="Email" value={<a href="mailto:Pinakasolutionhr@gmail.com" className="hover:text-brand-accent transition-colors">Pinakasolutionhr@gmail.com</a>} />
+                  <Info icon={Phone} label="Phone" value={<a href="tel:+919892592071" className="hover:text-brand-accent transition-colors">+91 98925 92071</a>} />
                   <Info icon={Clock} label="Working Hours" value="Mon–Fri, 9:00 — 19:00 (24/7 support)" />
                 </ul>
               </div>
@@ -120,7 +141,7 @@ function Field({ label, name, type = "text", required }: { label: string; name: 
   );
 }
 
-function Info({ icon: Icon, label, value }: { icon: React.ComponentType<{ className?: string }>; label: string; value: string }) {
+function Info({ icon: Icon, label, value }: { icon: React.ComponentType<{ className?: string }>; label: string; value: React.ReactNode }) {
   return (
     <li className="flex items-start gap-3">
       <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 border border-white/15 text-brand-accent">

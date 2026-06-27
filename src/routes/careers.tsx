@@ -77,7 +77,7 @@ function CareersPage() {
                     <li className="flex items-center gap-2"><MapPin className="h-4 w-4 text-brand-blue" /> {o.loc}</li>
                     <li className="flex items-center gap-2"><Clock className="h-4 w-4 text-brand-blue" /> {o.type}</li>
                   </ul>
-                  <a href="mailto:careers@pinakasolutions.com" className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-brand-blue group/link">
+                  <a href="mailto:Pinakasolutionhr@gmail.com" className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-brand-blue group/link">
                     Apply Now <ArrowUpRight className="h-4 w-4 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
                   </a>
                 </article>
