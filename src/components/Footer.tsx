@@ -36,8 +36,8 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden bg-brand-navy text-white">
       <div className="absolute inset-0 opacity-30 pointer-events-none">
-        <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-brand-blue blur-3xl animate-float-orb" />
-        <div className="absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-brand-green blur-3xl animate-float-orb" />
+        <div className="absolute -top-32 -left-32 h-96 w-96 rounded-none bg-brand-blue blur-3xl animate-float-orb" />
+        <div className="absolute -bottom-32 right-0 h-96 w-96 rounded-none bg-brand-green blur-3xl animate-float-orb" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8 pt-20 pb-10">
@@ -56,7 +56,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 hover:bg-white/10 hover:border-brand-accent transition-colors"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-none border border-white/15 bg-white/5 hover:bg-white/10 hover:border-brand-accent transition-colors"
                 >
                   <Linkedin className="h-4 w-4" />
                 </a>

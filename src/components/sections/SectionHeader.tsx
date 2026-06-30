@@ -17,10 +17,10 @@ export function SectionHeader({
     <div className={["max-w-3xl", align === "center" ? "mx-auto text-center" : ""].join(" ")}>
       {eyebrow && (
         <Reveal>
-          <div className={["inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold tracking-widest uppercase",
+          <div className={["inline-flex items-center gap-2 rounded-none px-3 py-1 text-xs font-semibold tracking-widest uppercase",
             invert ? "bg-white/10 text-brand-accent border border-white/15" : "bg-brand-blue/8 text-brand-blue border border-brand-blue/15"
           ].join(" ")}>
-            <span className="inline-block h-1.5 w-1.5 rounded-full bg-brand-green" />
+            <span className="inline-block h-1.5 w-1.5 rounded-none bg-brand-green" />
             {eyebrow}
           </div>
         </Reveal>

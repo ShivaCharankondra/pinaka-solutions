@@ -99,14 +99,14 @@ export function Hero() {
         >
           <Link
             to="/contact"
-            className="group inline-flex h-12 items-center gap-2 rounded-full gradient-brand px-7 text-sm font-semibold text-white shadow-glow hover:brightness-110 transition-all"
+            className="group inline-flex h-12 items-center gap-2 rounded-none bg-brand-navy px-7 text-sm font-semibold text-white hover:bg-brand-blue transition-all"
           >
             Get Started
             <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
           </Link>
           <Link
             to="/services"
-            className="inline-flex h-12 items-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 text-sm font-semibold text-white backdrop-blur-md hover:bg-white/10 transition-colors"
+            className="inline-flex h-12 items-center gap-2 rounded-none border border-white/20 bg-transparent px-7 text-sm font-semibold text-white backdrop-blur-md hover:bg-white/10 transition-colors"
           >
             Our Services
           </Link>

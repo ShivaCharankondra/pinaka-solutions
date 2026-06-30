@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
+import { Founder } from "@/components/sections/Founder";
 import { WhyChoose } from "@/components/sections/WhyChoose";
 import { Services } from "@/components/sections/Services";
 import { Industries } from "@/components/sections/Industries";
@@ -29,6 +30,7 @@ function Index() {
     <>
       <Hero />
       <About />
+      <Founder />
       <WhyChoose />
       <Services limit={6} />
       <Process />

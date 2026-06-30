@@ -38,7 +38,7 @@ export function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           className={[
-            "flex items-center justify-between rounded-full px-4 sm:px-6 transition-all duration-500 bg-white shadow-elegant",
+            "flex items-center justify-between rounded-none px-4 sm:px-6 transition-all duration-500 bg-white shadow-elegant",
             scrolled ? "h-20" : "h-24",
           ].join(" ")}
         >
@@ -54,13 +54,13 @@ export function Navbar() {
                   <Link
                     to={item.to}
                     className={[
-                      "relative inline-flex h-9 items-center rounded-full px-4 text-sm font-medium transition-colors text-brand-navy hover:text-brand-blue",
+                      "relative inline-flex h-9 items-center rounded-none px-4 text-sm font-medium transition-colors text-brand-navy hover:text-brand-blue",
                       active && "text-brand-blue",
                     ].filter(Boolean).join(" ")}
                   >
                     {item.label}
                     {active && (
-                      <span className="absolute inset-x-4 bottom-1 h-0.5 rounded-full gradient-brand" />
+                      <span className="absolute inset-x-4 bottom-1 h-0.5 rounded-none bg-brand-navy text-white" />
                     )}
                   </Link>
                 </li>
@@ -71,7 +71,7 @@ export function Navbar() {
           <div className="flex items-center gap-2">
             <Link
               to="/contact"
-              className="hidden md:inline-flex h-10 items-center gap-1.5 rounded-full gradient-brand px-5 text-sm font-semibold text-white shadow-glow hover:brightness-110 transition-all"
+              className="hidden md:inline-flex h-10 items-center gap-1.5 rounded-none bg-brand-navy px-5 text-sm font-semibold text-white hover:bg-brand-blue transition-all"
             >
               Get Started <ArrowRight className="h-4 w-4" />
             </Link>
@@ -80,7 +80,7 @@ export function Navbar() {
               aria-label="Toggle menu"
               onClick={() => setOpen((v) => !v)}
               className={[
-                "lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-navy",
+                "lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-none text-brand-navy",
               ].join(" ")}
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -105,7 +105,7 @@ export function Navbar() {
               <li>
                 <Link
                   to="/contact"
-                  className="mt-2 flex items-center justify-center rounded-full gradient-brand px-5 py-3 text-sm font-semibold text-white"
+                  className="mt-2 flex items-center justify-center rounded-none bg-brand-navy px-5 py-3 text-sm font-semibold text-white hover:bg-brand-blue"
                 >
                   Get Started
                 </Link>
