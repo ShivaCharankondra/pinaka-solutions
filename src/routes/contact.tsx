@@ -65,7 +65,7 @@ Interested in: ${service}
 Message:
 ${message}`;
                     
-                    const whatsappUrl = `https://wa.me/919892592071?text=${encodeURIComponent(text)}`;
+                    const whatsappUrl = `https://wa.me/19892592071?text=${encodeURIComponent(text)}`;
                     window.open(whatsappUrl, "_blank");
                     setSent(true);
                   }}
@@ -104,7 +104,7 @@ ${message}`;
                 <ul className="mt-6 space-y-5">
                   <Info icon={MapPin} label="Office" value="Global HQ — Enterprise Tower" />
                   <Info icon={Mail} label="Email" value={<a href="mailto:Pinakasolutionhr@gmail.com" className="hover:text-brand-accent transition-colors">Pinakasolutionhr@gmail.com</a>} />
-                  <Info icon={Phone} label="Phone" value={<a href="tel:+919892592071" className="hover:text-brand-accent transition-colors">+91 98925 92071</a>} />
+                  <Info icon={Phone} label="Phone" value={<a href="tel:+19892592071" className="hover:text-brand-accent transition-colors">+1 (989) 259-2071</a>} />
                   <Info icon={Clock} label="Working Hours" value="Mon–Fri, 9:00 — 19:00 (24/7 support)" />
                 </ul>
               </div>
